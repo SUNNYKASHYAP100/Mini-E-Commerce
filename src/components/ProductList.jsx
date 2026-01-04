@@ -43,7 +43,8 @@ export default function ProductList(){
           title: p.title,
           price: Number(p.price),
           category: p.category,
-          stock: p.stock ?? (p.rating ? 10 : 0)
+          stock: p.stock ?? (p.rating ? 10 : 0),
+          image: p.thumbnail
         }))
         setAll(mapped)
       }).catch(()=>{

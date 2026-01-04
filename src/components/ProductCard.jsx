@@ -3,6 +3,13 @@ import React from 'react'
 const ProductCard = React.memo(function ProductCard({ product, onAdd }) {
   return (
     <div className="card">
+      <img
+        src={product.image}
+        alt={product.title}
+        className="product-img"
+        loading="lazy"
+      />
+
       <h4>{product.title}</h4>
       <div className="muted">{product.category}</div>
       <div className="muted">{product.stock > 0 ? 'In stock' : 'Out of stock'}</div>
